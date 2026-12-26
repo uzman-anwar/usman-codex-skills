@@ -1,0 +1,3 @@
+interface:
+  display_name: "TeX on Usman’s MacBook Pro"
+  short_description: "Compile TeX on macOS with TinyTeX"

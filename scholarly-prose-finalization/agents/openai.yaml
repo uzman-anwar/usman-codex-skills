@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scholarly Prose Finalization"
+  short_description: "Finalize scholarly prose through explicit, approval-gated edits"
+  default_prompt: "Help me finalize this prose incrementally while preserving my claims, structure, and voice."

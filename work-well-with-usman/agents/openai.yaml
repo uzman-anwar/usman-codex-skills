@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work Well with Usman"
+  short_description: "Research collaboration in Usman’s preferred style"
+  default_prompt: "Use $work-well-with-usman to guide our research collaboration, communication, and reproducible experimental work."

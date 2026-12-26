@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compile Thesis"
+  short_description: "Build and verify the Cambridge PhD thesis PDF"
+  default_prompt: "Use $compile-thesis to rebuild the thesis PDF and report page count, errors, and undefined references/citations."
